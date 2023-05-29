@@ -1,5 +1,9 @@
 ## release notes
-  
+
+#### 0.12.0
+- Support virtual background  
+- Live transcriptions interface parameters modification: getLivetranscriptionHistory & getLiveTranscriptionSettings  
+- Bug fixed   
   
 #### 0.11.0  
 - Optimize the size of mobile SDKs  
