@@ -1,5 +1,11 @@
 ## release notes
 
+#### 0.13.0
+- Integrated segment reporting function
+- Add callOut/deleteDial interface functions and their callback functions
+- Update SDK error code  
+- Bug fixed 
+
 #### 0.12.0
 - Support virtual background  
 - Live transcriptions interface parameters modification: getLivetranscriptionHistory & getLiveTranscriptionSettings  
