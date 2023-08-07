@@ -1,5 +1,8 @@
 ## release notes
 
+#### 0.14.1
+- Bug fixed 
+
 #### 0.14.0
 - Add segment reporting in RCV process flow
 - Add isCallOutAllowed/onLocalDialStateChanged interface functions to make the function of callout more complete
