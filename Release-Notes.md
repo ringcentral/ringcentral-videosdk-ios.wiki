@@ -1,5 +1,9 @@
 ## release notes
 
+#### 0.14.2
+- Bug fixed
+- Add more segment reporting in RCV process flow
+
 #### 0.14.1
 - Bug fixed 
 
