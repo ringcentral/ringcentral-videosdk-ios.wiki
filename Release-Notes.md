@@ -1,4 +1,6 @@
 ## release notes
+#### 0.14.3
+- Bug fixed
 
 #### 0.14.2
 - Bug fixed
